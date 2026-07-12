@@ -27,6 +27,15 @@ export default function App() {
       >
         Go to Sign Up
       </Link>
+      <Link href="/Subscriptions">Spotify Subscriptions</Link>
+      <Link
+        href={{
+          pathname: "/subscriptions/[id]",
+          params: { id: "claude" },
+        }}
+      >
+        Claude Subscriptions
+      </Link>
     </View>
   );
 }
